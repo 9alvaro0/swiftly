@@ -1,7 +1,7 @@
 import type { NextConfig } from "next";
 
 // Only optimize images from our own bucket: "/v0/b/**" would accept any Firebase project.
-const storageBucket = process.env.NEXT_PUBLIC_FIREBASE_STORAGE_BUCKET;
+const storageBucket = process.env.NEXT_PUBLIC_FIREBASE_STORAGE_BUCKET?.trim();
 
 const nextConfig: NextConfig = {
     turbopack: {
